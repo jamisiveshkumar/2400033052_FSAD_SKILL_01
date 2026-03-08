@@ -1,0 +1,9 @@
+Git Version Control Lab Notes
+
+1. Initialize repository using: git init
+2. Check status using: git status
+3. Add files using: git add .
+4. Commit changes using: git commit -m "Initial commit"
+5. Create branch using: git branch feature-update
+6. Switch branch using: git checkout feature-update
+7. Merge branches using: git merge branch-name

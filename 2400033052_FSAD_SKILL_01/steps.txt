@@ -1,0 +1,27 @@
+FSAD Skill 1 - Git Version Control
+
+Commands used in this lab:
+
+git init
+git config --global user.name "Your Name"
+git config --global user.email "your_email@example.com"
+
+git status
+git add main.java notes.txt
+git commit -m "Initial commit"
+
+git branch feature-update
+git checkout feature-update
+# modify files
+git add .
+git commit -m "Feature update changes"
+
+git branch bug-fix
+git checkout bug-fix
+# modify files
+git add .
+git commit -m "Bug fix changes"
+
+git checkout main
+git merge feature-update
+git merge bug-fix
